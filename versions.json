@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "updated": "2026-12-15",
+  "plugins": {
+    "assetconsolidation": { "version": "0.1.10" },
+    "backupinfo": { "version": "0.6.1" },
+    "drillreport": { "version": "1.0.0" },
+    "githubrepos": { "version": "0.2.0" },
+    "icofr": { "version": "0.1.5" },
+    "integrasipaman": { "version": "4.16.2" },
+    "mist": { "version": "0.3.1" },
+    "nms": { "version": "1.2.2" },
+    "opmanager": { "version": "1.3.3" },
+    "riskregister": { "version": "2.3.2" },
+    "sac": { "version": "1.8.0" },
+    "sophosinfo": { "version": "0.3.3" },
+    "wafguard": { "version": "0.1.0" }
+  }
+}
