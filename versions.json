@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-23",
   "plugins": {
-    "assetconsolidation": { "version": "0.1.11" },
+    "assetconsolidation": { "version": "0.1.12" },
     "backupinfo": { "version": "0.6.1" },
     "drillreport": { "version": "1.0.0" },
     "githubrepos": { "version": "0.2.0" },
